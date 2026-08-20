@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local / remote helper scripts (may contain secrets — do not publish)
+/_*.py
+!/__init__.py
+remote_output/
+parts/
+parts_*/
+
+# Weights & media (too large / user-provided)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.mkv
+*.m4s
+*.mov
+video.mp4
+best.pt
+
+# Run outputs
+result*.mp4
+speed*.csv
+*.log
+
+# Temporary
+*.tmp
+*.bak

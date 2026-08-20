@@ -1,0 +1,46 @@
+THIRD-PARTY SOFTWARE NOTICES AND ACKNOWLEDGEMENTS
+==================================================
+
+This repository's application code integrates or depends on the following
+open-source projects. Their licenses and copyrights remain with their authors.
+
+1) Ultralytics YOLO
+   https://github.com/ultralytics/ultralytics
+   License: GNU Affero General Public License v3.0 (AGPL-3.0)
+   Used for: object detection and BYTETracker APIs.
+
+2) ByteTrack (algorithm / paper)
+   https://github.com/ifzhang/ByteTrack
+   Paper: Zhang et al., "ByteTrack: Multi-Object Tracking by Associating Every
+   Detection Box", ECCV 2022.
+   License: MIT (upstream ByteTrack repository)
+   Used for: multi-object tracking approach (via Ultralytics implementation).
+
+3) OpenCV
+   https://opencv.org/
+   https://github.com/opencv/opencv
+   License: Apache License 2.0
+   Used for: video I/O, Lucas–Kanade optical flow, Homography (RANSAC), drawing.
+
+4) PyTorch
+   https://github.com/pytorch/pytorch
+   License: BSD-style (see PyTorch LICENSE)
+   Used for: neural network inference (CUDA/CPU).
+
+5) NumPy
+   https://github.com/numpy/numpy
+   License: BSD
+   Used for: numerical arrays.
+
+6) lapx (Linear Assignment Problem solver)
+   https://github.com/rathaROG/lapx
+   Used transitively by Ultralytics tracking.
+
+7) filterpy
+   https://github.com/rlabbe/filterpy
+   License: MIT
+   May be used as a tracking / filtering dependency.
+
+Users must obtain and comply with each dependency's license when installing
+packages via pip (see requirements.txt). Trained model weights (e.g. best.pt)
+and input videos are user-supplied and are not covered by this NOTICE.

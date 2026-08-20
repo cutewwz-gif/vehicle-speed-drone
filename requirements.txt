@@ -1,0 +1,14 @@
+# Vehicle Speed Estimation from Drone Video
+# pip install -r requirements.txt
+# Install a matching CUDA PyTorch build from https://pytorch.org when using GPU.
+
+ultralytics>=8.1.0
+opencv-python-headless>=4.8.0
+numpy>=1.23.0
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=9.0.0
+scipy>=1.10.0
+filterpy>=1.4.5
+lapx>=0.5.2
+tqdm>=4.65.0
